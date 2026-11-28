@@ -3,14 +3,14 @@
 > Gerado automaticamente. Itens sem vinculo sao **candidatos a revisao**, nao comprovacao de falha de processamento.
 
 ## Servicos
-- erp-email-collector.service: Result=exit-code; ExecMainStatus=0
+- erp-email-collector.service: Result=success; ExecMainStatus=0
 - erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
 - BAIXADO: 4106
-- DUPLICADO: 38358
+- DUPLICADO: 38428
 - ERRO: 3
 - INVALID_XML: 1
 
