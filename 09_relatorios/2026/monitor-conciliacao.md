@@ -3,14 +3,14 @@
 > Gerado automaticamente. Itens sem vinculo sao **candidatos a revisao**, nao comprovacao de falha de processamento.
 
 ## Servicos
-- erp-email-collector.service: Result=success; ExecMainStatus=0
+- erp-email-collector.service: Result=exit-code; ExecMainStatus=0
 - erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
 - BAIXADO: 4114
-- DUPLICADO: 41042
+- DUPLICADO: 41162
 - ERRO: 3
 - INVALID_XML: 1
 
@@ -43,22 +43,22 @@
 | NF | fornecedor | valor | tipo |
 | --- | --- | --- | --- |
 | 3690960 | JBS S/A | 7167.27 | COMPRA |
-| 5630382 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 191.52 | COMPRA |
 | 5630383 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 2502.71 | COMPRA |
+| 5630382 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 191.52 | COMPRA |
 | 3681029 | JBS S/A | 11174.41 | COMPRA |
 | 5599938 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 996.12 | COMPRA |
 | 355340 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 1001.20 | COMPRA |
-| 5625895 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 383.04 | DEVOLUCAO |
+| 2496912 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 660.30 | COMPRA |
 | 356281 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 10197.60 | COMPRA |
 | 3685753 | JBS S/A | 8011.25 | COMPRA |
 | 5613595 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 1458.10 | COMPRA |
 | 56071 | CASA FLORA LTDA | 706.27 | COMPRA |
 | 355424 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 1034.15 | COMPRA |
 | 2483071 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 452.76 | COMPRA |
-| 10763882 | BRF S.A. | 294.94 | COMPRA |
 | 3688716 | JBS S/A | 859.56 | COMPRA |
+| 5625895 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 383.04 | DEVOLUCAO |
+| 10763882 | BRF S.A. | 294.94 | COMPRA |
 | 5622868 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 383.04 | COMPRA |
-| 2496912 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 660.30 | COMPRA |
 
 ## Limitacoes
 - NFs XML sem vinculo direto nao sao automaticamente erros: podem ser XMLs de terceiros, duplicatas ou devolucoes.
