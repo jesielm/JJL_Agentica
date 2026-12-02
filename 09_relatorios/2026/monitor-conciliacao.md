@@ -9,8 +9,8 @@
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
-- BAIXADO: 4124
-- DUPLICADO: 47145
+- BAIXADO: 4127
+- DUPLICADO: 47263
 - ERRO: 3
 - INVALID_XML: 1
 
