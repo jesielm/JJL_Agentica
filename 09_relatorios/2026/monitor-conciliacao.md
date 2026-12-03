@@ -4,13 +4,13 @@
 
 ## Servicos
 - erp-email-collector.service: Result=success; ExecMainStatus=0
-- erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
+- erp-oc-ingestion.service: Result=success; ExecMainStatus=0
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
 - BAIXADO: 4129
-- DUPLICADO: 52105
+- DUPLICADO: 52215
 - ERRO: 3
 - INVALID_XML: 1
 
