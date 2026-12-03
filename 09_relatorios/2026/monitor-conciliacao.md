@@ -3,14 +3,14 @@
 > Gerado automaticamente. Itens sem vinculo sao **candidatos a revisao**, nao comprovacao de falha de processamento.
 
 ## Servicos
-- erp-email-collector.service: Result=success; ExecMainStatus=0
-- erp-oc-ingestion.service: Result=success; ExecMainStatus=0
+- erp-email-collector.service: Result=exit-code; ExecMainStatus=0
+- erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
-- BAIXADO: 4128
-- DUPLICADO: 51416
+- BAIXADO: 4129
+- DUPLICADO: 51530
 - ERRO: 3
 - INVALID_XML: 1
 
@@ -18,7 +18,7 @@
 
 | email_id | arquivo | recebido | erro |
 | --- | --- | --- | --- |
-| Nenhum |  |  |  |
+| 55609 | JJL - OC - 110691.PDF | 2026-12-03 12:37:15+00 |  |
 
 ## Erros de coleta
 
