@@ -4,13 +4,13 @@
 
 ## Servicos
 - erp-email-collector.service: Result=success; ExecMainStatus=0
-- erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
+- erp-oc-ingestion.service: Result=success; ExecMainStatus=0
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
 - BAIXADO: 4128
-- DUPLICADO: 51242
+- DUPLICADO: 51416
 - ERRO: 3
 - INVALID_XML: 1
 
@@ -58,8 +58,8 @@
 | 5622868 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 383.04 | COMPRA |
 | 10763882 | BRF S.A. | 294.94 | COMPRA |
 | 3688716 | JBS S/A | 859.56 | COMPRA |
-| 2496912 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 660.30 | COMPRA |
 | 5625895 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 383.04 | DEVOLUCAO |
+| 2496912 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 660.30 | COMPRA |
 | 356281 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 10197.60 | COMPRA |
 | 3685753 | JBS S/A | 8011.25 | COMPRA |
 
