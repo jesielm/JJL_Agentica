@@ -9,8 +9,8 @@
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
-- BAIXADO: 4131
-- DUPLICADO: 53915
+- BAIXADO: 4132
+- DUPLICADO: 54149
 - ERRO: 3
 - INVALID_XML: 1
 
@@ -18,6 +18,7 @@
 
 | email_id | arquivo | recebido | erro |
 | --- | --- | --- | --- |
+| 58139 | JJL- OC - 110732.PDF | 2026-12-04 11:45:03+00 |  |
 | 57930 | JJL - OC - 110745.PDF | 2026-12-04 10:03:56+00 |  |
 | 55609 | JJL - OC - 110691.PDF | 2026-12-03 12:37:15+00 |  |
 
