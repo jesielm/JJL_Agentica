@@ -10,7 +10,7 @@
 
 ## Situacao da coleta
 - BAIXADO: 4132
-- DUPLICADO: 54149
+- DUPLICADO: 54238
 - ERRO: 3
 - INVALID_XML: 1
 
