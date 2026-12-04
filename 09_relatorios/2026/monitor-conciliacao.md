@@ -3,14 +3,14 @@
 > Gerado automaticamente. Itens sem vinculo sao **candidatos a revisao**, nao comprovacao de falha de processamento.
 
 ## Servicos
-- erp-email-collector.service: Result=success; ExecMainStatus=0
+- erp-email-collector.service: Result=exit-code; ExecMainStatus=0
 - erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
 ## Situacao da coleta
 - BAIXADO: 4132
-- DUPLICADO: 54459
+- DUPLICADO: 54574
 - ERRO: 3
 - INVALID_XML: 1
 
@@ -18,9 +18,7 @@
 
 | email_id | arquivo | recebido | erro |
 | --- | --- | --- | --- |
-| 58139 | JJL- OC - 110732.PDF | 2026-12-04 11:45:03+00 |  |
-| 57930 | JJL - OC - 110745.PDF | 2026-12-04 10:03:56+00 |  |
-| 55609 | JJL - OC - 110691.PDF | 2026-12-03 12:37:15+00 |  |
+| Nenhum |  |  |  |
 
 ## Erros de coleta
 
@@ -35,6 +33,9 @@
 
 | OC | unidade | entrega | validacao |
 | --- | --- | --- | --- |
+| 110691 | CENTRO | 2026-12-08 | PARSED_PDF |
+| 110745 | CENTRO | 2026-12-08 | PARSED_PDF |
+| 110732 | BARRA | 2026-12-08 | PARSED_PDF |
 | 110438 | BARRA | 2026-12-01 | PARSED_PDF |
 | 110439 | BARRA | 2026-12-01 | PARSED_PDF |
 | 110548 | CENTRO | 2026-12-01 | PARSED_PDF |
