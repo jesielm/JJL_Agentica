@@ -45,7 +45,6 @@
 | 356876 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 14383.60 | COMPRA |
 | 356877 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 9549.84 | COMPRA |
 | 2506881 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 380.00 | COMPRA |
-| 3690960 | JBS S/A | 7167.27 | COMPRA |
 
 ## Limitacoes
 - NFs XML sem vinculo direto nao sao automaticamente erros: podem ser XMLs de terceiros, duplicatas ou devolucoes.
