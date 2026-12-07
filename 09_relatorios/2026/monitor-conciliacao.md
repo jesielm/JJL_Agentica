@@ -4,7 +4,7 @@
 
 ## Servicos
 - erp-email-collector.service: Result=exit-code; ExecMainStatus=1
-- erp-oc-ingestion.service: Result=success; ExecMainStatus=0
+- erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
@@ -46,8 +46,6 @@
 | 356877 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 9549.84 | COMPRA |
 | 2506881 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 380.00 | COMPRA |
 | 3690960 | JBS S/A | 7167.27 | COMPRA |
-| 5630382 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 191.52 | COMPRA |
-| 5630383 | RIO QUALITY COMERCIO DE ALIMENTOS S/A | 2502.71 | COMPRA |
 
 ## Limitacoes
 - NFs XML sem vinculo direto nao sao automaticamente erros: podem ser XMLs de terceiros, duplicatas ou devolucoes.
