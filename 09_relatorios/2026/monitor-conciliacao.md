@@ -3,7 +3,7 @@
 > Gerado automaticamente. Itens sem vinculo sao **candidatos a revisao**, nao comprovacao de falha de processamento.
 
 ## Servicos
-- erp-email-collector.service: Result=success; ExecMainStatus=0
+- erp-email-collector.service: Result=exit-code; ExecMainStatus=1
 - erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
@@ -42,8 +42,6 @@
 | NF | fornecedor | valor | tipo |
 | --- | --- | --- | --- |
 | 2512873 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 961.79 | COMPRA |
-| 356876 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 14383.60 | COMPRA |
-| 356877 | CANTAGALO2012 COMERCIO DE CARNES LTDA  ME | 9549.84 | COMPRA |
 
 ## Limitacoes
 - NFs XML sem vinculo direto nao sao automaticamente erros: podem ser XMLs de terceiros, duplicatas ou devolucoes.
