@@ -41,7 +41,7 @@
 
 | NF | fornecedor | valor | tipo |
 | --- | --- | --- | --- |
-| 2512873 | NUTRYMAX COMERCIO DE PRODUTOS ALIMENTICIOS LTDA | 961.79 | COMPRA |
+| Nenhum |  |  |  |
 
 ## Limitacoes
 - NFs XML sem vinculo direto nao sao automaticamente erros: podem ser XMLs de terceiros, duplicatas ou devolucoes.
