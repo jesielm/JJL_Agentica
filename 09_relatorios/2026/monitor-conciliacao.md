@@ -4,7 +4,7 @@
 
 ## Servicos
 - erp-email-collector.service: Result=exit-code; ExecMainStatus=1
-- erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
+- erp-oc-ingestion.service: Result=success; ExecMainStatus=0
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
 
