@@ -3,7 +3,7 @@
 > Gerado automaticamente. Itens sem vinculo sao **candidatos a revisao**, nao comprovacao de falha de processamento.
 
 ## Servicos
-- erp-email-collector.service: Result=exit-code; ExecMainStatus=1
+- erp-email-collector.service: Result=success; ExecMainStatus=0
 - erp-oc-ingestion.service: Result=exit-code; ExecMainStatus=1
 - erp-supplier-ingestion.service: Result=success; ExecMainStatus=0
 - erp-push-notifier.service: Result=success; ExecMainStatus=0
@@ -33,9 +33,7 @@
 
 | OC | unidade | entrega | validacao |
 | --- | --- | --- | --- |
-| 111002 | BARRA | 2026-12-15 | PARSED_PDF |
-| 110956 | CENTRO | 2026-12-15 | PARSED_PDF |
-| 110982 | BARRA | 2026-12-15 | PARSED_PDF |
+| Nenhum |  |  |  |
 
 ## NFs registradas nos ultimos 7 dias
 
