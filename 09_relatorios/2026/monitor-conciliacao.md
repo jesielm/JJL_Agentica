@@ -33,8 +33,8 @@
 
 | OC | unidade | entrega | validacao |
 | --- | --- | --- | --- |
-| 111281 | CENTRO | 2027-01-04 | PARSED_PDF |
-| 111280 | CENTRO | 2027-01-04 | PARSED_PDF |
+| 111281 | CENTRO | 2027-01-05 | PARSED_PDF |
+| 111280 | CENTRO | 2027-01-05 | PARSED_PDF |
 | 111241 | BARRA | 2027-01-05 | PARSED_PDF |
 | 111242 | BARRA | 2027-01-05 | PARSED_PDF |
 
